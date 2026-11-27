@@ -8,6 +8,26 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Dramaindo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.dramaindo",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.dramaindo-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.dramaindo.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2394459371749128977",
+            "name": "Dramaindo",
+            "language": "id",
+            "homeUrl": "https://web.dramaindo.app"
+          }
+        ]
+      },
+      {
         "name": "Ryukomik",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.ryukomikanime",
         "resources": {
