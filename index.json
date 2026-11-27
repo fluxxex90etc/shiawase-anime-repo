@@ -1,1 +1,32 @@
-{"badgeLabel":"SHI","contact":{"website":"https://github.com/fluxxex90etc/shiawase-anime-extensions"},"extensionList":{"extensions":[]},"name":"Shiawase","signingKey":"8733f135346a9fdf2ff9cb138d3d0a65e61f7a81a75a12206628711f84002be9"}
+{
+  "name": "Shiawase",
+  "badgeLabel": "SHI",
+  "signingKey": "8733f135346a9fdf2ff9cb138d3d0a65e61f7a81a75a12206628711f84002be9",
+  "contact": {
+    "website": "https://github.com/fluxxex90etc/shiawase-anime-extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Ryukomik",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.ryukomikanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.ryukomikanime-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.ryukomikanime.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8514921831398456146",
+            "name": "Ryukomik",
+            "language": "id",
+            "homeUrl": "https://ryukomik.com"
+          }
+        ]
+      }
+    ]
+  }
+}
