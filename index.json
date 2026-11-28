@@ -46,6 +46,26 @@
             "homeUrl": "https://ryukomik.com"
           }
         ]
+      },
+      {
+        "name": "Sanka",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.sanka",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.sanka-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.sanka.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6175096978734420272",
+            "name": "Sanka",
+            "language": "id",
+            "homeUrl": "https://www.sankavollerei.web.id"
+          }
+        ]
       }
     ]
   }
