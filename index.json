@@ -28,6 +28,26 @@
         ]
       },
       {
+        "name": "NontonAnimeID",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.nontonanimeid",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.nontonanimeid-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.nontonanimeid.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6908590296357770447",
+            "name": "NontonAnimeID",
+            "language": "id",
+            "homeUrl": "https://nontonanime.id"
+          }
+        ]
+      },
+      {
         "name": "Ryukomik",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.ryukomikanime",
         "resources": {
