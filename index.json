@@ -91,12 +91,12 @@
         "name": "Sanka",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.sanka",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.sanka-v14.2.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.sanka-v14.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.sanka.png"
         },
         "extensionLib": "14",
-        "versionCode": "2",
-        "versionName": "14.2",
+        "versionCode": "3",
+        "versionName": "14.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
