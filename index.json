@@ -48,6 +48,86 @@
         ]
       },
       {
+        "name": "Anichin",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.anichin",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.anichin-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.anichin.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8649781042191808916",
+            "name": "Anichin",
+            "language": "id",
+            "homeUrl": "https://anichin.moe"
+          }
+        ]
+      },
+      {
+        "name": "Anoboy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.anoboy",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.anoboy-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.anoboy.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6580202303232848970",
+            "name": "Anoboy",
+            "language": "id",
+            "homeUrl": "https://anoboy.quest"
+          }
+        ]
+      },
+      {
+        "name": "DrakorID",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.drakorid",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.drakorid-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.drakorid.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "496304045601357692",
+            "name": "DrakorID",
+            "language": "id",
+            "homeUrl": "https://kr.drakor-id.top"
+          }
+        ]
+      },
+      {
+        "name": "Drakorindo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.drakorindo",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-id.drakorindo-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.drakorindo.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7715108107375510438",
+            "name": "Drakorindo",
+            "language": "id",
+            "homeUrl": "https://drakorindo.autos"
+          }
+        ]
+      },
+      {
         "name": "Dramaindo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.dramaindo",
         "resources": {
