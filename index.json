@@ -8,6 +8,46 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "KissKh",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.kisskh",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-en.kisskh-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kisskh.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2434089544252410046",
+            "name": "KissKh",
+            "language": "en",
+            "homeUrl": "https://www.kisskhweb.org"
+          }
+        ]
+      },
+      {
+        "name": "MyAsianTV",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.myasiantv",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/apk/aniyomi-en.myasiantv-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.myasiantv.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "636935766530283234",
+            "name": "MyAsianTV",
+            "language": "en",
+            "homeUrl": "https://myasiantv.vc"
+          }
+        ]
+      },
+      {
         "name": "Dramaindo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.dramaindo",
         "resources": {
